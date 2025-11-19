@@ -1,0 +1,790 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Mental Completo de HTML</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="logo-area">
+      <span class="logo-dot"></span>
+      <span class="logo-text">Mapa Mental Dev</span>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" aria-label="Alternar tema">🌙</button>
+      <a class="btn-primary" href="mapa_mental.html">← Voltar aos mapas mentais</a>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Mapa Mental Completo de HTML</h1>
+        <p>Estrutura completa e interativa para dominar HTML do básico ao avançado</p>
+      </div>
+    </section>
+
+    <section class="mindmap-complete">
+      <div class="mindmap-tree">
+        
+        <details class="topic-branch">
+          <summary>▸ 1. Introdução ao HTML</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• O que é HTML?</summary>
+                <ul class="detail-list">
+                  <li>• HyperText Markup Language</li>
+                  <li>• Linguagem de marcação de hipertexto</li>
+                  <li>• Define estrutura e conteúdo</li>
+                  <li>• Usa tags para identificar conteúdo</li>
+                  <li>• Não é linguagem de programação</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Para que serve</summary>
+                <ul class="detail-list">
+                  <li>• Estruturar conteúdo web</li>
+                  <li>• Criar páginas e aplicações</li>
+                  <li>• Base para CSS e JavaScript</li>
+                  <li>• Organizar informações</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Como funciona o navegador</summary>
+                <ul class="detail-list">
+                  <li>• Lê o código HTML</li>
+                  <li>• Interpreta as tags</li>
+                  <li>• Constrói o DOM</li>
+                  <li>• Renderiza visualmente</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• HTML não é linguagem de programação</summary>
+                <ul class="detail-list">
+                  <li>• É linguagem de marcação</li>
+                  <li>• Não tem lógica ou algoritmos</li>
+                  <li>• Apenas estrutura conteúdo</li>
+                  <li>• Precisa de CSS e JS para interatividade</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• DOM — modelo de objetos</summary>
+                <ul class="detail-list">
+                  <li>• Document Object Model</li>
+                  <li>• Representação em árvore</li>
+                  <li>• Cada tag é um nó</li>
+                  <li>• JavaScript manipula o DOM</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Por que aprender HTML</summary>
+                <ul class="detail-list">
+                  <li>• Base de toda web</li>
+                  <li>• Fácil de aprender</li>
+                  <li>• Essencial para desenvolvimento</li>
+                  <li>• Controle sobre conteúdo</li>
+                  <li>• Fundação para CSS e JS</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Ferramentas básicas: VS Code + navegador</summary>
+                <ul class="detail-list">
+                  <li>• Visual Studio Code (editor)</li>
+                  <li>• Google Chrome (navegador)</li>
+                  <li>• Extensões úteis: Live Server</li>
+                  <li>• DevTools para debug</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 2. Estrutura básica de um documento</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Segue estrutura padrão</summary>
+                <ul class="detail-list">
+                  <li>• Todos documentos HTML seguem mesma base</li>
+                  <li>• Estrutura hierárquica obrigatória</li>
+                  <li>• Padrão reconhecido por todos navegadores</li>
+                  <li>• Facilita manutenção e leitura</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Elementos mínimos</summary>
+                <ul class="detail-list">
+                  <li>
+                    <details class="subtopic-item">
+                      <summary>• &lt;!DOCTYPE html&gt; (HTML5, primeira linha)</summary>
+                      <ul class="detail-list">
+                        <li>• Declara versão HTML5</li>
+                        <li>• Primeira linha obrigatória</li>
+                        <li>• Evita modo quirks do navegador</li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="subtopic-item">
+                      <summary>• &lt;html&gt;</summary>
+                      <ul class="detail-list">
+                        <li>• Tag raiz</li>
+                        <li>• Atributo lang="pt-BR"</li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="subtopic-item">
+                      <summary>• &lt;head&gt; (Metadados, não exibidos)</summary>
+                      <ul class="detail-list">
+                        <li>• &lt;meta charset="UTF-8"&gt; (codificação)</li>
+                        <li>• &lt;meta name="viewport"&gt; (design responsivo)</li>
+                        <li>• &lt;title&gt; (título da aba)</li>
+                      </ul>
+                    </details>
+                  </li>
+                  <li>
+                    <details class="subtopic-item">
+                      <summary>• &lt;body&gt; (Conteúdo visível)</summary>
+                      <ul class="detail-list">
+                        <li>• Todo conteúdo que aparece na página</li>
+                        <li>• Textos, imagens, links, formulários</li>
+                        <li>• Estrutura semântica recomendada</li>
+                        <li>• Onde aplicamos CSS e JavaScript</li>
+                      </ul>
+                    </details>
+                  </li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Como criar o primeiro arquivo (.html)</summary>
+                <ul class="detail-list">
+                  <li>• Criar arquivo com extensão .html</li>
+                  <li>• Estrutura básica completa</li>
+                  <li>• Salvar com codificação UTF-8</li>
+                  <li>• Abrir no navegador para testar</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 3. Tags fundamentais</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Estrutura de uma tag</summary>
+                <ul class="detail-list">
+                  <li>• &lt;tag&gt;conteúdo&lt;/tag&gt;</li>
+                  <li>• Tag de abertura e fechamento</li>
+                  <li>• Atributos opcionais</li>
+                  <li>• Tags vazias (self-closing)</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Tags de texto</summary>
+                <ul class="detail-list">
+                  <li>• &lt;h1&gt; a &lt;h6&gt; - cabeçalhos</li>
+                  <li>• &lt;p&gt; - parágrafos</li>
+                  <li>• &lt;br&gt; - quebra de linha</li>
+                  <li>• &lt;hr&gt; - linha horizontal</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Comentários &lt;!-- --&gt;</summary>
+                <ul class="detail-list">
+                  <li>• Não aparecem na página</li>
+                  <li>• Explicam partes do código</li>
+                  <li>• Úteis para organização</li>
+                  <li>• Podem ser temporários</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Títulos e hierarquia</summary>
+                <ul class="detail-list">
+                  <li>• h1 = título principal (único)</li>
+                  <li>• h2 = subtítulos</li>
+                  <li>• h3-h6 = níveis menores</li>
+                  <li>• Não pular níveis</li>
+                  <li>• Importante para SEO</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 4. Formatação de texto</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Ênfase</summary>
+                <ul class="detail-list">
+                  <li>• &lt;strong&gt; - importância (negrito)</li>
+                  <li>• &lt;em&gt; - ênfase (itálico)</li>
+                  <li>• &lt;b&gt; - apenas visual negrito</li>
+                  <li>• &lt;i&gt; - apenas visual itálico</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Destaque</summary>
+                <ul class="detail-list">
+                  <li>• &lt;mark&gt; - texto destacado</li>
+                  <li>• &lt;small&gt; - texto pequeno</li>
+                  <li>• &lt;u&gt; - sublinhado</li>
+                  <li>• &lt;s&gt; - riscado</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Citações</summary>
+                <ul class="detail-list">
+                  <li>• &lt;q&gt; - citação inline</li>
+                  <li>• &lt;blockquote&gt; - citação em bloco</li>
+                  <li>• &lt;cite&gt; - fonte da citação</li>
+                </ul>
+              </details>
+            </li>
+            <li>• &lt;code&gt;, &lt;sub&gt;, &lt;sup&gt;</li>
+            <li>• &lt;abbr title="..."&gt;</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 5. Listas</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Listas não ordenadas (&lt;ul&gt;)</summary>
+                <ul class="detail-list">
+                  <li>• Ordem não importa</li>
+                  <li>• Marcadores (bullets)</li>
+                  <li>• Itens com &lt;li&gt;</li>
+                  <li>• Pode ser aninhada</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Listas ordenadas (&lt;ol&gt;)</summary>
+                <ul class="detail-list">
+                  <li>• Ordem é importante</li>
+                  <li>• Numeração automática</li>
+                  <li>• start="5" - inicia no 5</li>
+                  <li>• reversed - ordem reversa</li>
+                  <li>• type="A" - letras maiúsculas</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Lista de definição (&lt;dl&gt;)</summary>
+                <ul class="detail-list">
+                  <li>• &lt;dt&gt; - termo a definir</li>
+                  <li>• &lt;dd&gt; - definição do termo</li>
+                  <li>• Útil para glossários</li>
+                  <li>• FAQ, dicionários</li>
+                </ul>
+              </details>
+            </li>
+            <li>• Listas aninhadas</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 6. Links e navegação</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• &lt;a href="..."&gt;</summary>
+                <ul class="detail-list">
+                  <li>• Tag de link básica</li>
+                  <li>• href = destino obrigatório</li>
+                  <li>• Texto entre tags é clicável</li>
+                  <li>• Pode envolver imagens</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Tipos de links</summary>
+                <ul class="detail-list">
+                  <li>• Externo: https://site.com</li>
+                  <li>• Interno: ./pagina.html</li>
+                  <li>• Email: mailto:email@site.com</li>
+                  <li>• Telefone: tel:+5511999999999</li>
+                  <li>• Download: href="arquivo.pdf" download</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• target="_blank" + rel="noopener"</summary>
+                <ul class="detail-list">
+                  <li>• _blank abre em nova aba</li>
+                  <li>• rel="noopener" por segurança</li>
+                  <li>• Evita acesso à janela original</li>
+                  <li>• Boa prática obrigatória</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Âncoras (#secao)</summary>
+                <ul class="detail-list">
+                  <li>• Links internos na mesma página</li>
+                  <li>• href="#topo" vai para id="topo"</li>
+                  <li>• Útil para navegação rápida</li>
+                  <li>• Melhora experiência do usuário</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 7. Imagens e multimídia</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• &lt;img src="..." alt="..."&gt;</summary>
+                <ul class="detail-list">
+                  <li>• src = caminho obrigatório</li>
+                  <li>• alt = texto alternativo obrigatório</li>
+                  <li>• width, height para dimensionar</li>
+                  <li>• title para tooltip</li>
+                  <li>• loading="lazy" para performance</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• &lt;figure&gt; e &lt;figcaption&gt;</summary>
+                <ul class="detail-list">
+                  <li>• figure agrupa imagem + legenda</li>
+                  <li>• figcaption = legenda semântica</li>
+                  <li>• Melhor que div + p</li>
+                  <li>• Importante para acessibilidade</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• &lt;video&gt;</summary>
+                <ul class="detail-list">
+                  <li>• controls - mostra controles</li>
+                  <li>• autoplay - inicia sozinho</li>
+                  <li>• loop - repete infinitamente</li>
+                  <li>• muted - sem som inicial</li>
+                  <li>• poster - imagem de capa</li>
+                  <li>• &lt;source&gt; para múltiplos formatos</li>
+                </ul>
+              </details>
+            </li>
+            <li>• &lt;audio controls&gt;</li>
+            <li>• &lt;iframe&gt; (YouTube, Maps)</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 8. Tabelas</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Estrutura básica</summary>
+                <ul class="detail-list">
+                  <li>• &lt;table&gt; - contêiner da tabela</li>
+                  <li>• &lt;tr&gt; - table row (linha)</li>
+                  <li>• &lt;th&gt; - table header (cabeçalho)</li>
+                  <li>• &lt;td&gt; - table data (célula)</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Estrutura semântica</summary>
+                <ul class="detail-list">
+                  <li>• &lt;thead&gt; - cabeçalho da tabela</li>
+                  <li>• &lt;tbody&gt; - corpo da tabela</li>
+                  <li>• &lt;tfoot&gt; - rodapé da tabela</li>
+                  <li>• Melhora acessibilidade</li>
+                  <li>• Facilita estilização CSS</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• colspan e rowspan</summary>
+                <ul class="detail-list">
+                  <li>• colspan - mescla colunas</li>
+                  <li>• rowspan - mescla linhas</li>
+                  <li>• Útil para cabeçalhos complexos</li>
+                  <li>• Cuidado com acessibilidade</li>
+                </ul>
+              </details>
+            </li>
+            <li>• &lt;caption&gt;</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 9. Formulários</summary>
+          <ul class="subtopics">
+            <li>• &lt;form&gt; (action, method)</li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Campos &lt;input&gt;</summary>
+                <ul class="detail-list">
+                  <li>• text - texto simples</li>
+                  <li>• email - validação de email</li>
+                  <li>• password - oculta texto</li>
+                  <li>• number - apenas números</li>
+                  <li>• date - seletor de data</li>
+                  <li>• color - seletor de cor</li>
+                  <li>• file - upload de arquivo</li>
+                  <li>• range - controle deslizante</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Radio e checkbox</summary>
+                <ul class="detail-list">
+                  <li>• radio - escolha única (mesmo name)</li>
+                  <li>• checkbox - múltipla escolha</li>
+                  <li>• checked - pré-selecionado</li>
+                  <li>• label associado obrigatório</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• &lt;select&gt;, &lt;option&gt;, &lt;optgroup&gt;</summary>
+                <ul class="detail-list">
+                  <li>• select - lista suspensa</li>
+                  <li>• option - cada opção</li>
+                  <li>• optgroup - agrupa opções</li>
+                  <li>• multiple - seleção múltipla</li>
+                  <li>• selected - opção pré-selecionada</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• &lt;textarea&gt;</summary>
+                <ul class="detail-list">
+                  <li>• Texto longo/múltiplas linhas</li>
+                  <li>• rows e cols para tamanho</li>
+                  <li>• placeholder para dica</li>
+                  <li>• maxlength para limite</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Botões: submit, reset, button</summary>
+                <ul class="detail-list">
+                  <li>• submit - envia formulário</li>
+                  <li>• reset - limpa campos</li>
+                  <li>• button - ação customizada</li>
+                  <li>• disabled - desabilita botão</li>
+                </ul>
+              </details>
+            </li>
+            <li>• &lt;fieldset&gt; e &lt;legend&gt;</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 10. Elementos semânticos</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Elementos principais</summary>
+                <ul class="detail-list">
+                  <li>• &lt;header&gt; - cabeçalho</li>
+                  <li>• &lt;nav&gt; - navegação</li>
+                  <li>• &lt;main&gt; - conteúdo principal</li>
+                  <li>• &lt;article&gt; - conteúdo independente</li>
+                  <li>• &lt;section&gt; - seção temática</li>
+                  <li>• &lt;aside&gt; - conteúdo lateral</li>
+                  <li>• &lt;footer&gt; - rodapé</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Outros elementos</summary>
+                <ul class="detail-list">
+                  <li>• &lt;time&gt; - data/hora</li>
+                  <li>• &lt;address&gt; - informações de contato</li>
+                  <li>• &lt;details&gt; - conteúdo expansível</li>
+                  <li>• &lt;summary&gt; - resumo do details</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Benefícios: SEO, acessibilidade</summary>
+                <ul class="detail-list">
+                  <li>• Motores de busca entendem melhor</li>
+                  <li>• Leitores de tela navegam melhor</li>
+                  <li>• Código mais organizado</li>
+                  <li>• Manutenção facilitada</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 11. Atributos HTML</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Atributos globais</summary>
+                <ul class="detail-list">
+                  <li>• id - identificador único</li>
+                  <li>• class - grupos para CSS</li>
+                  <li>• title - tooltip ao passar mouse</li>
+                  <li>• lang - idioma do elemento</li>
+                  <li>• hidden - esconde elemento</li>
+                  <li>• data-* - dados customizados</li>
+                  <li>• style - CSS inline (evitar)</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Atributos booleanos</summary>
+                <ul class="detail-list">
+                  <li>• Presença = true, ausência = false</li>
+                  <li>• checked, disabled, required</li>
+                  <li>• hidden, readonly, multiple</li>
+                  <li>• Não precisam de valor</li>
+                </ul>
+              </details>
+            </li>
+            <li>• Atributos específicos por tag</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 12. Boas práticas</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Estrutura e organização</summary>
+                <ul class="detail-list">
+                  <li>• Estrutura HTML5 válida</li>
+                  <li>• Indentação consistente</li>
+                  <li>• Elementos semânticos sempre</li>
+                  <li>• Comentários explicativos</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Acessibilidade</summary>
+                <ul class="detail-list">
+                  <li>• alt obrigatório em imagens</li>
+                  <li>• label associado a inputs</li>
+                  <li>• Hierarquia h1 → h2 → h3</li>
+                  <li>• Contraste adequado</li>
+                  <li>• Navegação por teclado</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• SEO e performance</summary>
+                <ul class="detail-list">
+                  <li>• Títulos descritivos</li>
+                  <li>• Meta descriptions</li>
+                  <li>• URLs amigáveis</li>
+                  <li>• Imagens otimizadas</li>
+                  <li>• loading="lazy" em imagens</li>
+                </ul>
+              </details>
+            </li>
+            <li>• Validação W3C</li>
+            <li>• Nomenclatura descritiva</li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 13. Exercícios práticos</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Nível iniciante</summary>
+                <ul class="detail-list">
+                  <li>• Página pessoal básica</li>
+                  <li>• Receita culinária (listas, imagens)</li>
+                  <li>• Currículo simples (tabelas, listas)</li>
+                  <li>• Formulário de contato básico</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Nível intermediário</summary>
+                <ul class="detail-list">
+                  <li>• Blog post com comentários</li>
+                  <li>• Galeria de imagens</li>
+                  <li>• Página de produto e-commerce</li>
+                  <li>• Tabela de horários complexa</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Nível avançado</summary>
+                <ul class="detail-list">
+                  <li>• Landing page completa</li>
+                  <li>• Portal de notícias</li>
+                  <li>• Dashboard administrativo</li>
+                  <li>• Site institucional</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 14. Projeto final</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Site multi-páginas</summary>
+                <ul class="detail-list">
+                  <li>• Home (index.html) - apresentação</li>
+                  <li>• Sobre - história, missão</li>
+                  <li>• Serviços/Produtos - catálogo</li>
+                  <li>• Contato - formulário + mapa</li>
+                  <li>• Blog/Notícias (opcional)</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Requisitos técnicos</summary>
+                <ul class="detail-list">
+                  <li>• HTML5 válido (W3C)</li>
+                  <li>• 10+ imagens com alt descritivo</li>
+                  <li>• 2+ tabelas (preços, horários)</li>
+                  <li>• 3+ listas (navegação, features)</li>
+                  <li>• 1+ formulário completo</li>
+                  <li>• Todos elementos semânticos</li>
+                  <li>• Menu de navegação consistente</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Critérios de avaliação</summary>
+                <ul class="detail-list">
+                  <li>• Código limpo e organizado</li>
+                  <li>• Acessibilidade implementada</li>
+                  <li>• SEO básico aplicado</li>
+                  <li>• Funcionalidade dos formulários</li>
+                  <li>• Consistência visual</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+        <details class="topic-branch">
+          <summary>▸ 15. Referências</summary>
+          <ul class="subtopics">
+            <li>
+              <details class="subtopic-item">
+                <summary>• Documentação oficial</summary>
+                <ul class="detail-list">
+                  <li>• MDN Web Docs - referência completa</li>
+                  <li>• W3C HTML Specification</li>
+                  <li>• HTML Living Standard (WHATWG)</li>
+                  <li>• W3Schools - tutoriais básicos</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Ferramentas essenciais</summary>
+                <ul class="detail-list">
+                  <li>• W3C Validator - validação</li>
+                  <li>• Can I Use - compatibilidade</li>
+                  <li>• VS Code - editor recomendado</li>
+                  <li>• Chrome DevTools - debug</li>
+                  <li>• Lighthouse - auditoria</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Recursos de conteúdo</summary>
+                <ul class="detail-list">
+                  <li>• Unsplash, Pexels - imagens gratuitas</li>
+                  <li>• Lorem Picsum - placeholder imagens</li>
+                  <li>• Lorem Ipsum - texto placeholder</li>
+                  <li>• Google Fonts - fontes web</li>
+                </ul>
+              </details>
+            </li>
+            <li>
+              <details class="subtopic-item">
+                <summary>• Próximos passos</summary>
+                <ul class="detail-list">
+                  <li>• CSS - estilização e layout</li>
+                  <li>• JavaScript - interatividade</li>
+                  <li>• Frameworks - React, Vue</li>
+                  <li>• Backend - Node.js, PHP</li>
+                </ul>
+              </details>
+            </li>
+          </ul>
+        </details>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Desenvolvido por <strong>Natalia Armond</strong> • Front-end Developer</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

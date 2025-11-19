@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mapa Mental do Desenvolvedor Front-end</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body class="light">
+  <header class="site-header">
+    <div class="logo-area">
+      <span class="logo-dot"></span>
+      <span class="logo-text">Mapa Mental Dev</span>
+    </div>
+
+    <div class="header-actions">
+      <button id="themeToggle" aria-label="Alternar tema">
+        🌙
+      </button>
+      <a class="btn-primary" href="pages/estudo.html">
+        Acessar conteúdo completo →
+      </a>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Mapa Mental do Desenvolvedor Front-end</h1>
+        <p>
+          Uma visão geral organizada da jornada de estudos: HTML, CSS, JavaScript,
+          projetos, carreira, produtividade e muito mais — tudo em um painel visual
+          com cara de landing page profissional.
+        </p>
+        <div class="hero-tags">
+          <span>Front-end</span>
+          <span>Estudos</span>
+          <span>Carreira</span>
+          <span>HTML • CSS • JS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mapa mental em blocos (inspirado na sua imagem) -->
+    <section class="mindmap-section">
+      <h2>Visão geral do mapa mental</h2>
+      <p class="mindmap-subtitle">
+        Clique nos tópicos para expandir e visualizar os subtemas. Este mapa é um
+        resumo visual — o conteúdo completo está na página de estudo.
+      </p>
+
+      <div class="mindmap-grid">
+
+        <!-- HTML -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">HTML</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Introdução ao HTML</li>
+            <li>Estrutura básica de um documento</li>
+            <li>Tags fundamentais (h1–h6, p, a, img, etc.)</li>
+            <li>Formatação de texto</li>
+            <li>Listas, links e navegação</li>
+            <li>Imagens e multimídia</li>
+            <li>Tabelas e formulários</li>
+            <li>Elementos semânticos</li>
+            <li>Boas práticas + projeto final</li>
+          </ul>
+        </article>
+
+        <!-- CSS -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">CSS</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Seletores e especificidade</li>
+            <li>Box model</li>
+            <li>Display, flexbox e grid</li>
+            <li>Cores, tipografia e espaçamentos</li>
+            <li>Responsividade e media queries</li>
+            <li>Boas práticas de organização</li>
+          </ul>
+        </article>
+
+        <!-- JavaScript -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">JavaScript</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Variáveis, tipos e operadores</li>
+            <li>Funções e escopo</li>
+            <li>DOM e eventos</li>
+            <li>Funções de array (map, filter, reduce)</li>
+            <li>Async/await (introdução)</li>
+          </ul>
+        </article>
+
+        <!-- Git & GitHub -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">Git & GitHub</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Commits, branches e merges</li>
+            <li>Fluxo básico: clone, pull, push</li>
+            <li>Pull requests e code review</li>
+            <li>GitHub Pages para projetos estáticos</li>
+          </ul>
+        </article>
+
+        <!-- Carreira -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">Carreira</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Portfólio vivo (projetos reais)</li>
+            <li>LinkedIn estratégico</li>
+            <li>Participação em comunidades</li>
+            <li>Estudo contínuo e reciclagem</li>
+          </ul>
+        </article>
+
+        <!-- Organização & Estudos -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">Organização & Estudos</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Planejamento semanal</li>
+            <li>Metas por tema (HTML, CSS, JS)</li>
+            <li>Revisão e prática com projetos</li>
+            <li>Materiais de apoio e referências</li>
+          </ul>
+        </article>
+
+        <!-- Projetos -->
+        <article class="node-card">
+          <button class="node-header" type="button">
+            <span class="node-label">Projetos</span>
+            <span class="node-toggle">+</span>
+          </button>
+          <ul class="node-content">
+            <li>Página pessoal</li>
+            <li>Landing page simples</li>
+            <li>Formulário completo</li>
+            <li>Mini blog estático</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Desenvolvido por <strong>Natalia Armond</strong> • Front-end Developer
+    </p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+
+</html>

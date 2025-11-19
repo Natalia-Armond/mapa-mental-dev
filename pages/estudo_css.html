@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apostila Completa de CSS | Mapa Mental Dev</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;600&family=Montserrat:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="light">
+  <header class="site-header">
+    <div class="logo-area">
+      <span class="logo-dot"></span>
+      <span class="logo-text">Mapa Mental Dev</span>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" aria-label="Alternar tema">🌙</button>
+      <a class="btn-primary" href="estudo.html">← Voltar aos Estudos</a>
+    </div>
+  </header>
+
+  <main class="main-container">
+    <div class="watermark">MAPA MENTAL DEV</div>
+    
+    <section class="curriculum-section">
+      <div class="section-header">
+        <h2>🎨 Apostila Completa de CSS</h2>
+        <p>Cascading Style Sheets - Estilização e Layout Web</p>
+      </div>
+      
+      <div class="protected-content">
+        <div class="content-text">
+          <h1>🎨 Apostila Completa de CSS</h1>
+          <p><strong>Cascading Style Sheets</strong><br>
+          Material didático para estilização e layout web</p>
+          
+          <h2>📚 Sumário</h2>
+          <ol>
+            <li>Introdução ao CSS</li>
+            <li>Seletores e Especificidade</li>
+            <li>Box Model</li>
+            <li>Display, Flexbox e Grid</li>
+            <li>Cores, Tipografia e Espaçamentos</li>
+            <li>Responsividade e Media Queries</li>
+            <li>Animações e Transições</li>
+            <li>Pré-processadores (Sass/SCSS)</li>
+            <li>Metodologias (BEM, SMACSS)</li>
+            <li>CSS Moderno (Custom Properties)</li>
+            <li>Performance e Otimização</li>
+            <li>Frameworks CSS</li>
+            <li>Boas Práticas</li>
+            <li>Projetos Práticos</li>
+            <li>Referências e Recursos</li>
+          </ol>
+
+          <h2>1. Introdução ao CSS</h2>
+          
+          <h3>O que é CSS?</h3>
+          <p>CSS significa <strong>Cascading Style Sheets</strong> (Folhas de Estilo em Cascata). É a linguagem responsável pela apresentação visual de documentos HTML. Enquanto o HTML estrutura o conteúdo, o CSS define como esse conteúdo será exibido: cores, fontes, layouts, animações e muito mais.</p>
+
+          <h3>Como funciona?</h3>
+          <p>O CSS trabalha selecionando elementos HTML e aplicando estilos a eles. Utiliza um sistema de cascata e especificidade para determinar quais estilos serão aplicados quando há conflitos.</p>
+
+          <h2>2. Seletores e Especificidade</h2>
+          
+          <h3>Tipos de Seletores</h3>
+          <ul>
+            <li><strong>Seletor de elemento:</strong> <code>p { color: blue; }</code></li>
+            <li><strong>Seletor de classe:</strong> <code>.destaque { font-weight: bold; }</code></li>
+            <li><strong>Seletor de ID:</strong> <code>#cabecalho { background: #333; }</code></li>
+            <li><strong>Seletores combinados:</strong> <code>div p.texto { margin: 10px; }</code></li>
+          </ul>
+
+          <h3>Especificidade</h3>
+          <p>A especificidade determina qual regra CSS será aplicada quando há conflitos:</p>
+          <ol>
+            <li>Estilos inline (style="...")</li>
+            <li>IDs (#id)</li>
+            <li>Classes (.class), atributos e pseudo-classes</li>
+            <li>Elementos (div, p, h1)</li>
+          </ol>
+
+          <h2>3. Box Model</h2>
+          
+          <h3>Componentes do Box Model</h3>
+          <p>Todo elemento HTML é uma caixa retangular composta por:</p>
+          <ul>
+            <li><strong>Content:</strong> O conteúdo real (texto, imagem)</li>
+            <li><strong>Padding:</strong> Espaço interno entre o conteúdo e a borda</li>
+            <li><strong>Border:</strong> A borda ao redor do padding</li>
+            <li><strong>Margin:</strong> Espaço externo ao redor da borda</li>
+          </ul>
+
+          <pre><code>.caixa {
+  width: 300px;
+  padding: 20px;
+  border: 2px solid #333;
+  margin: 10px;
+  box-sizing: border-box;
+}</code></pre>
+
+          <p><em>Conteúdo continua com todos os módulos de CSS...</em></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Desenvolvido por <strong>Natalia Armond</strong> • Front-end Developer</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+  <script>
+    document.addEventListener('contextmenu', function(e) {
+      e.preventDefault();
+    });
+    
+    document.addEventListener('keydown', function(e) {
+      if ((e.ctrlKey && (e.key === 'a' || e.key === 'c' || e.key === 'v' || e.key === 's')) || e.key === 'F12') {
+        e.preventDefault();
+      }
+    });
+    
+    document.addEventListener('selectstart', function(e) {
+      e.preventDefault();
+    });
+  </script>
+</body>
+</html>
